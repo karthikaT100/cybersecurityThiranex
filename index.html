@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7f2">
+    <title>Password Strength Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Securely home">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span>securely</span>
+        </a>
+        <span class="privacy-label"><span aria-hidden="true">●</span> Private by design</span>
+      </header>
+
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">YOUR FIRST LINE OF DEFENSE</p>
+        <h1 id="page-title">Is your password<br><span>strong enough?</span></h1>
+        <p class="intro">Check its strength in seconds. Your password never leaves this device.</p>
+      </section>
+
+      <section class="analyzer-card" aria-label="Password analyzer">
+        <label class="field-label" for="password">Enter a password to check</label>
+        <div class="password-field">
+          <input id="password" type="password" autocomplete="new-password" spellcheck="false"
+            placeholder="Type your password..." aria-describedby="privacy-note">
+          <button class="visibility-button" id="toggle-visibility" type="button" aria-label="Show password" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+        </div>
+        <p class="privacy-note" id="privacy-note"><span aria-hidden="true">🔒</span> Analyzed on your device. Never saved or shared.</p>
+
+        <div class="strength-summary" aria-live="polite">
+          <div class="strength-heading">
+            <span class="field-label">Password strength</span>
+            <span class="strength-label" id="strength-label">Waiting for password</span>
+          </div>
+          <div class="strength-meter" role="progressbar" aria-label="Password strength" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0">
+            <span class="meter-segment"></span><span class="meter-segment"></span>
+            <span class="meter-segment"></span><span class="meter-segment"></span>
+          </div>
+          <p class="strength-message" id="strength-message">Start typing to see how your password holds up.</p>
+        </div>
+
+        <div class="checks">
+          <h2>Strength checklist</h2>
+          <ul class="check-list">
+            <li data-check="length"><span class="check-icon" aria-hidden="true"></span><span>At least 12 characters</span></li>
+            <li data-check="long"><span class="check-icon" aria-hidden="true"></span><span>16+ characters for extra protection</span></li>
+            <li data-check="case"><span class="check-icon" aria-hidden="true"></span><span>Uppercase and lowercase letters</span></li>
+            <li data-check="number"><span class="check-icon" aria-hidden="true"></span><span>At least one number</span></li>
+            <li data-check="symbol"><span class="check-icon" aria-hidden="true"></span><span>At least one symbol</span></li>
+            <li data-check="unique"><span class="check-icon" aria-hidden="true"></span><span>Avoid common or repeated patterns</span></li>
+          </ul>
+        </div>
+
+        <div class="suggestion">
+          <div class="suggestion-copy">
+            <span class="suggestion-icon" aria-hidden="true">✦</span>
+            <div>
+              <h2>Need a stronger idea?</h2>
+              <p>Generate a random password right here.</p>
+            </div>
+          </div>
+          <button class="generate-button" id="generate-password" type="button">Generate one <span aria-hidden="true">↗</span></button>
+          <div class="generated-result" id="generated-result" hidden>
+            <code id="generated-password"></code>
+            <button class="copy-button" id="copy-password" type="button">Copy</button>
+          </div>
+          <p class="copy-status" id="copy-status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <footer>
+        <span>Good passwords are long, unique, and hard to guess.</span>
+        <span>Tip: a password manager can help you create and remember them.</span>
+      </footer>
+    </main>
+  </body>
+</html>
