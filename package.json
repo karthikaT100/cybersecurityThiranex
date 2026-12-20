@@ -1,0 +1,10 @@
+{
+  "name": "local-config-vulnerability-scanner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A safe, local-only scanner for common web application configuration risks",
+  "scripts": {
+    "scan": "node scanner.js",
+    "test": "node --test"
+  }
+}

@@ -1,16 +1,40 @@
-# Password Strength Analyzer
+# Local Configuration Vulnerability Scanner
 
-A simple website that checks how strong a password is. It also suggests a random password you can use as a starting point.
+A dependency-free Node.js mini project for checking a local web application
+project for common insecure configurations.
 
-## How to use
+## Run
 
-1. Open `index.html` in a web browser.
-2. Type a password to see its strength and checklist.
-3. Select **Generate one** to make a random password.
-4. Select **Copy** to copy the generated password.
+Requires Node.js 18 or newer.
 
-## Privacy
+```text
+node scanner.js <path-to-project>
+```
 
-Passwords are checked in your browser. The app does not save or send them anywhere.
+Exit codes:
 
-The checker looks for password length, different character types, common passwords, repeated characters, and simple sequences. It does not check whether a password was used before or appears in a global password database.
+- `0`: scan completed without high-severity findings (medium and informational
+  findings may still be listed).
+- `1`: scan completed and found one or more high-severity issues.
+- `2`: invalid usage or the scan could not be completed.
+
+Run the focused tests with:
+
+```text
+npm test
+```
+
+## Checks
+
+- Debug mode enabled.
+- Wildcard CORS origins.
+- Disabled TLS certificate verification.
+- Credential-like hardcoded values. Secret values are never printed.
+- Floating or remote npm dependency specifiers such as `latest`, `*`, Git URLs,
+  or direct HTTP URLs.
+
+The scanner reads local source and configuration files only. It does not open
+ports, send requests, or connect to a target. It is a lightweight audit aid,
+not a substitute for dependency advisory tools or a full security assessment.
+The dependency check identifies floating/remote declarations; it does not
+compare versions against a live vulnerability database.
