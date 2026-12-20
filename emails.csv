@@ -1,0 +1,41 @@
+text,label
+"Your package is scheduled for delivery tomorrow. Track its progress in the carrier app.",legitimate
+"Hi Maya, are we still meeting for lunch at noon? Let me know if you need to change the time.",legitimate
+"The monthly team meeting has moved to Thursday at 10 AM. The updated calendar invite is attached.",legitimate
+"Thanks for your order. Your receipt is available in your account order history.",legitimate
+"Please review the attached draft before Friday's project discussion.",legitimate
+"Your library books are due next week. Renew them online if you need more time.",legitimate
+"The office will be closed on Monday for the public holiday.",legitimate
+"Your appointment with Dr. Lee is confirmed for 3:30 PM on Tuesday.",legitimate
+"Here are the notes from today's planning session. Please add any corrections to the shared document.",legitimate
+"Your monthly statement is ready to view after signing in through the usual banking app.",legitimate
+"Could you send me the latest version of the presentation when you have a chance?",legitimate
+"The neighborhood association picnic will start at 1 PM in the park this Saturday.",legitimate
+"We received your support request and will reply within two business days.",legitimate
+"The recipe you asked for is below. I hope the family enjoys it this weekend!",legitimate
+"Your password was changed successfully. If you did not make this change, contact support using the number on your card.",legitimate
+"The school newsletter includes next month's events and classroom updates.",legitimate
+"The project files are ready in the shared workspace. Let me know if you have trouble accessing them.",legitimate
+"This is a reminder that your subscription renews on the date shown in your account settings.",legitimate
+"Thank you for volunteering. Your shift begins at 9 AM at the community center.",legitimate
+"The train is running about ten minutes late. I will text you when I arrive.",legitimate
+"Security alert: your account is suspended. Click here to verify your account immediately at http://account-check.example.invalid",phishing
+"Act now to claim your free gift! Confirm your account and password at www.prize-claim.example.invalid",phishing
+"We detected unusual activity. Verify your account now by visiting http://secure-login.example.invalid",phishing
+"You have won a prize! Click here and enter your password to collect it today.",phishing
+"Limited time offer!!! Act now to receive a free gift. Confirm your account at www.reward.example.invalid",phishing
+"Your mailbox will be closed unless you verify your account immediately: http://mail-check.example.invalid",phishing
+"Security alert: your payment failed. Click here to update your account details and password.",phishing
+"Congratulations, you are selected for a cash prize. Claim it now at http://winner.example.invalid",phishing
+"Urgent: account suspended. Verify your account and confirm your password using this link: www.account-fix.example.invalid",phishing
+"You have an unpaid toll. Pay today at http://payment-notice.example.invalid to avoid a penalty.",phishing
+"A limited time gift is waiting. Click here to claim your reward before it expires!",phishing
+"Your bank account has been locked. Act now to restore access at www.bank-verify.example.invalid",phishing
+"We need you to confirm your account password to stop an unauthorized transfer. Visit http://account-security.example.invalid",phishing
+"Free gift for the first 100 customers! Claim your prize now by clicking here.",phishing
+"Security alert!!! Your account is suspended. Verify your account at http://urgent-check.example.invalid",phishing
+"Your delivery is on hold due to an address problem. Confirm your details here: www.delivery-update.example.invalid",phishing
+"Act now: your streaming account will be cancelled. Click here to update your password.",phishing
+"You have been selected for a limited time cash reward. Claim your prize at http://cash-bonus.example.invalid",phishing
+"Unusual sign-in detected. Confirm your account immediately using this link: www.identity-check.example.invalid",phishing
+"Final notice: a free gift is waiting for you. Verify your account and claim it today!",phishing

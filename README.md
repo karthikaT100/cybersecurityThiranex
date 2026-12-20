@@ -1,40 +1,20 @@
-# Local Configuration Vulnerability Scanner
+# Phishing Email Detection
 
-A dependency-free Node.js mini project for checking a local web application
-project for common insecure configurations.
+A small Scikit-learn project that classifies email text as `phishing` or
+`legitimate`. It combines TF-IDF word and phrase features with simple signals:
+message length, URL count, suspicious keyword count, exclamation count, and
+uppercase-letter ratio.
 
 ## Run
 
-Requires Node.js 18 or newer.
-
-```text
-node scanner.js <path-to-project>
+```powershell
+python -m pip install -r requirements.txt
+python phishing_detector.py
+python phishing_detector.py --email "Urgent: verify your account at http://example.com"
 ```
 
-Exit codes:
-
-- `0`: scan completed without high-severity findings (medium and informational
-  findings may still be listed).
-- `1`: scan completed and found one or more high-severity issues.
-- `2`: invalid usage or the scan could not be completed.
-
-Run the focused tests with:
-
-```text
-npm test
-```
-
-## Checks
-
-- Debug mode enabled.
-- Wildcard CORS origins.
-- Disabled TLS certificate verification.
-- Credential-like hardcoded values. Secret values are never printed.
-- Floating or remote npm dependency specifiers such as `latest`, `*`, Git URLs,
-  or direct HTTP URLs.
-
-The scanner reads local source and configuration files only. It does not open
-ports, send requests, or connect to a target. It is a lightweight audit aid,
-not a substitute for dependency advisory tools or a full security assessment.
-The dependency check identifies floating/remote declarations; it does not
-compare versions against a live vulnerability database.
+The script uses a stratified 75/25 train/test split, then prints test accuracy,
+a classification report, and a confusion matrix. `data/emails.csv` is a small,
+synthetic demonstration dataset; its metrics are for demonstrating the workflow
+only and do not indicate real-world performance. Replace it with a larger,
+representative, appropriately labeled dataset before practical use.
