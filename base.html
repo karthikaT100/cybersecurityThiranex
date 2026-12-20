@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7f2">
+    <title>{% block title %}Secure Login{% endblock %} · Securely</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="{{ url_for('index') }}">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span>securely</span>
+        </a>
+        <span class="privacy-label"><span aria-hidden="true">●</span> Secure sign in</span>
+      </header>
+      <section class="auth-card" aria-labelledby="page-title">
+        {% block content %}{% endblock %}
+      </section>
+      <footer>
+        <span>Your account credentials are protected with Argon2id.</span>
+        <span>Passwords are never stored in plain text.</span>
+      </footer>
+    </main>
+  </body>
+</html>

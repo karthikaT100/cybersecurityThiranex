@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Your account{% endblock %}
+{% block content %}
+  <p class="eyebrow">ACCOUNT</p>
+  <h1 id="page-title">You’re signed in</h1>
+  <p class="intro">Welcome, <strong>{{ username }}</strong>. Your session is active.</p>
+  <form method="post" action="{{ url_for('logout') }}">
+    <input type="hidden" name="csrf_token" value="{{ g.session['csrf_token'] }}">
+    <button class="secondary-button" type="submit">Sign out</button>
+  </form>
+{% endblock %}

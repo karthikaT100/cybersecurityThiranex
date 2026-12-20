@@ -1,2 +1,2 @@
-pandas>=2.0
-scikit-learn>=1.3
+Flask>=3.0,<4.0
+argon2-cffi>=23.1,<26.0
